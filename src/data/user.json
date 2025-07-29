@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main Street, Anytown, NY 12345",
+    "phone": "+1-555-123-4567"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Oak Avenue, Springfield, CA 90210",
+    "phone": "+1-555-987-6543"
+  },
+  {
+    "id": 3,
+    "name": "Michael Johnson",
+    "email": "michael.johnson@example.com",
+    "address": "789 Pine Road, Riverside, TX 73301",
+    "phone": "+1-555-456-7890"
+  },
+  {
+    "id": 4,
+    "name": "Sarah Williams",
+    "email": "sarah.williams@example.com",
+    "address": "321 Elm Street, Lakewood, FL 33701",
+    "phone": "+1-555-234-5678"
+  },
+  {
+    "id": 5,
+    "name": "David Brown",
+    "email": "david.brown@example.com",
+    "address": "654 Maple Drive, Boulder, CO 80301",
+    "phone": "+1-555-345-6789"
+  },
+  {
+    "id": 6,
+    "name": "sebas",
+    "email": "sebas",
+    "address": "addres",
+    "phone": "123"
+  },
+  {
+    "id": 7,
+    "name": "sebas",
+    "email": "sebas",
+    "address": "addres",
+    "phone": "123"
+  },
+  {
+    "id": 8,
+    "name": "sebas 2 ",
+    "email": "sebas 2",
+    "address": "sebas",
+    "phone": "123"
+  },
+  {
+    "id": 9,
+    "name": "Random User",
+    "email": "randomuser@example.com",
+    "address": "123 Random St, Imaginary City",
+    "phone": "123-456-7890"
+  }
+]
